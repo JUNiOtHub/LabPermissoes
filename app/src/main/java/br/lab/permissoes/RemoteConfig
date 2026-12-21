@@ -1,0 +1,14 @@
+package br.lab.permissoes;
+
+public final class RemoteConfig {
+    private RemoteConfig() {}
+
+    // Troque pelo endereço do SEU servidor.
+    // Em teste local, use o IP local do PC.
+    public static final String SERVER_URL =
+            "ws://192.168.1.100:8080";
+
+    // Troque por uma senha longa e privada.
+    public static final String SECRET =
+            "TROQUE_ESTA_SENHA";
+}
